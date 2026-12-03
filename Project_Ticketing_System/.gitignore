@@ -1,0 +1,8 @@
+# Compiled output (peers can rebuild it)
+*.jar
+*.class
+
+# Build folders and IDE files
+build/
+out/
+.idea/
